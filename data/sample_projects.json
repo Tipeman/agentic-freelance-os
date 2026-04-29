@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sample-001",
+    "title": "Build a Python automation script for CSV reporting",
+    "budget_usd": 350,
+    "description": "We need a Python script that reads several CSV files, validates required columns, merges data, and exports a weekly Excel report. The script should be easy to run by a non-technical team member.",
+    "skills": ["python", "csv", "excel", "automation"],
+    "client_signals": ["clear deliverable", "small scope", "non-technical user"]
+  },
+  {
+    "id": "sample-002",
+    "title": "Create an AI chatbot for internal knowledge base",
+    "budget_usd": 2500,
+    "description": "We want an internal chatbot that can answer questions from company policy documents and onboarding materials. It should support file ingestion, citation, admin upload, and basic analytics.",
+    "skills": ["rag", "llm", "python", "web app", "vector database"],
+    "client_signals": ["high value", "needs architecture", "risk of vague scope"]
+  },
+  {
+    "id": "sample-003",
+    "title": "Fix React dashboard performance issues",
+    "budget_usd": 900,
+    "description": "Our React dashboard is slow when filtering large tables. We need someone to inspect rendering issues, optimize state updates, and improve perceived performance without rewriting the whole app.",
+    "skills": ["react", "performance", "frontend", "debugging"],
+    "client_signals": ["specific pain", "existing app", "needs diagnosis"]
+  }
+]
+
